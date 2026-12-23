@@ -2,8 +2,8 @@
 // ---- DATABASE SETTINGS (XAMPP defaults) ----
 const DB_HOST = 'localhost';
 const DB_NAME = 'nhrti_imprest';
-const DB_USER = 'root';
-const DB_PASS = '';
+const DB_USER = 'u851415326_imprest';
+const DB_PASS = '284753Nt';
 // --------------------------------------------
 session_start();
 date_default_timezone_set('Africa/Lusaka');
