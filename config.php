@@ -1,7 +1,7 @@
 <?php
 // ---- DATABASE SETTINGS (XAMPP defaults) ----
 const DB_HOST = 'localhost';
-const DB_NAME = 'nhrti_imprest';
+const DB_NAME = 'u851415326_imprest';
 const DB_USER = 'u851415326_imprest';
 const DB_PASS = '284753Nt';
 // --------------------------------------------
